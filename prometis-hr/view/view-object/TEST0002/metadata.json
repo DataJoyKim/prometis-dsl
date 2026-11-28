@@ -1,0 +1,17 @@
+{
+  "kind": "ViewObject",
+  "version": 1,
+  "objectCode": "TEST0002",
+  "objectName": "TEST0002",
+  "type": "VIEW_BUILDER",
+  "useAuthValidation": true,
+  "usePermissionValidation": true,
+  "useToolbar": true,
+  "content": [
+    {
+      "id": "row2",
+      "type": "row"
+    }
+  ],
+  "codes": [ ]
+}
