@@ -1,0 +1,32 @@
+{
+  "kind": "Workflow",
+  "version": 1,
+  "workflowCode": "FRM_COMPANY_LIST",
+  "displayName": "회사 목록 조회",
+  "note": null,
+  "useAuthValidation": true,
+  "permissions": [
+    "VALID_PASS"
+  ],
+  "ipGroups": [],
+  "domains": [],
+  "nodes": [
+    {
+      "nodeId": "n1",
+      "functionType": "SQL",
+      "functionName": "FRM_COMPANY_LIST",
+      "errorResolveType": null,
+      "orderNum": 1,
+      "isLogging": null,
+      "requestMessageId": "searchParam",
+      "responseMessageId": "companyList",
+      "requestMessageType": "SELECT",
+      "responseMessageType": "SELECT",
+      "positionX": 80,
+      "positionY": 120
+    }
+  ],
+  "edges": [],
+  "conditions": [],
+  "errorResponses": []
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "Menu",
+  "version": 1,
+  "menuCd": "FRM0001",
+  "menuNm": "회사 관리",
+  "parentMenuCd": null,
+  "orderNum": 1,
+  "icon": "fas fa-building",
+  "objectCode": "FRM0001",
+  "permissions": []
+}

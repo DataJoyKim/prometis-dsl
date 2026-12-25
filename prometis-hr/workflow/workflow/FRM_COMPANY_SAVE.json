@@ -1,0 +1,32 @@
+{
+  "kind": "Workflow",
+  "version": 1,
+  "workflowCode": "FRM_COMPANY_SAVE",
+  "displayName": "회사 저장",
+  "note": null,
+  "useAuthValidation": true,
+  "permissions": [
+    "VALID_PASS"
+  ],
+  "ipGroups": [],
+  "domains": [],
+  "nodes": [
+    {
+      "nodeId": "n1",
+      "functionType": "ENTITY",
+      "functionName": "FRM_COMPANY",
+      "errorResolveType": null,
+      "orderNum": 1,
+      "isLogging": null,
+      "requestMessageId": "companyList",
+      "responseMessageId": "companySaved",
+      "requestMessageType": "SELECT",
+      "responseMessageType": "SELECT",
+      "positionX": 80,
+      "positionY": 120
+    }
+  ],
+  "edges": [],
+  "conditions": [],
+  "errorResponses": []
+}

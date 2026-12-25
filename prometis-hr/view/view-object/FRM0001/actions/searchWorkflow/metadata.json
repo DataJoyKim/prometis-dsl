@@ -1,0 +1,32 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "searchWorkflow",
+  "displayName": "조회 워크플로우",
+  "type": "WORKFLOW",
+  "argsName": null,
+  "contents": {
+    "workflowCode": "FRM_COMPANY_LIST",
+    "confirmMsg": "",
+    "requestMessages": [
+      {
+        "messageId": "searchParam",
+        "columnSet": ""
+      }
+    ],
+    "resultHandler": [
+      {
+        "orderNum": "1",
+        "handlerType": "DATA_BINDING",
+        "handlerContent": "{\"messageId\": \"companyList\", \"dataProvider\": \"companyList\"}"
+      }
+    ],
+    "failureHandler": [
+      {
+        "orderNum": "1",
+        "handlerType": "ALERT",
+        "handlerContent": ""
+      }
+    ]
+  }
+}

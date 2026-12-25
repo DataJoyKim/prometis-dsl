@@ -1,0 +1,15 @@
+{
+  "kind": "Query",
+  "version": 1,
+  "queryName": "FRM_COMPANY_LIST",
+  "displayName": "회사 목록",
+  "dataSourceName": "prometis_hr",
+  "params": [
+    {
+      "paramName": "keyword",
+      "paramType": "STRING",
+      "autoValueType": "DEFAULT",
+      "inOut": "IN"
+    }
+  ]
+}
