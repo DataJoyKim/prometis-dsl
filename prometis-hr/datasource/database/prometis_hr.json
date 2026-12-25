@@ -5,7 +5,7 @@
   "displayName": "Prometis HR 데이터소스",
   "note": "",
   "databaseKind": "MARIADB",
-  "url": "jdbc:mariadb://app-builder-metadatadb:3306/prometis_hr",
+  "url": "jdbc:mariadb://app-builder-metadatadb:3306/hr_core",
   "username": "prometisadmin",
   "maximumPoolSize": 100,
   "minimumIdle": 100,
