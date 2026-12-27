@@ -174,14 +174,6 @@
               "action": "search"
             },
             {
-              "type": "button",
-              "id": "btnNew",
-              "label": "신규 등록",
-              "icon": "fas fa-plus",
-              "variant": "default",
-              "action": "newCompany"
-            },
-            {
               "type": "card-body",
               "id": "bodyList",
               "children": [
@@ -300,6 +292,14 @@
           "useCardHeader": true,
           "useHeaderDivider": false,
           "children": [
+            {
+              "type": "button",
+              "id": "btnNew",
+              "label": "신규 등록",
+              "icon": "fas fa-plus",
+              "variant": "default",
+              "action": "newCompany"
+            },
             {
               "type": "button",
               "id": "btnDelete",
