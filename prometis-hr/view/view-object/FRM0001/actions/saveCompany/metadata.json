@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "saveCompany",
+  "displayName": "저장 요청",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}

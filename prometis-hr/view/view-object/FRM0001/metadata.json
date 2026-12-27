@@ -10,79 +10,218 @@
   "content": [
     {
       "type": "row",
-      "id": "row1",
+      "id": "rowSummary",
+      "children": [
+        {
+          "type": "col",
+          "id": "col_metricTotal",
+          "size": "col-3",
+          "mobileSize": "col-6",
+          "children": [
+            {
+              "type": "metric",
+              "id": "metricTotal",
+              "dataProvider": "companySummary",
+              "width": "100%",
+              "height": "",
+              "title": "전체 회사",
+              "icon": "fas fa-building",
+              "accent": "blue",
+              "subText": "조회 결과 기준",
+              "valueAlias": "total",
+              "aggregate": "last",
+              "decimals": "",
+              "useThousands": true,
+              "compact": false,
+              "prefix": "",
+              "suffix": "",
+              "compareMode": "none",
+              "compareAlias": "",
+              "compareLabel": "",
+              "deltaType": "percent",
+              "invertTrend": false,
+              "useSparkline": false
+            }
+          ]
+        },
+        {
+          "type": "col",
+          "id": "col_metricActive",
+          "size": "col-3",
+          "mobileSize": "col-6",
+          "children": [
+            {
+              "type": "metric",
+              "id": "metricActive",
+              "dataProvider": "companySummary",
+              "width": "100%",
+              "height": "",
+              "title": "운영 중",
+              "icon": "fas fa-check-circle",
+              "accent": "green",
+              "subText": "오늘 기준 유효한 회사",
+              "valueAlias": "active",
+              "aggregate": "last",
+              "decimals": "",
+              "useThousands": true,
+              "compact": false,
+              "prefix": "",
+              "suffix": "",
+              "compareMode": "none",
+              "compareAlias": "",
+              "compareLabel": "",
+              "deltaType": "percent",
+              "invertTrend": false,
+              "useSparkline": false
+            }
+          ]
+        },
+        {
+          "type": "col",
+          "id": "col_metricEnding",
+          "size": "col-3",
+          "mobileSize": "col-6",
+          "children": [
+            {
+              "type": "metric",
+              "id": "metricEnding",
+              "dataProvider": "companySummary",
+              "width": "100%",
+              "height": "",
+              "title": "종료 임박",
+              "icon": "fas fa-hourglass-half",
+              "accent": "orange",
+              "subText": "30일 이내 종료",
+              "valueAlias": "ending",
+              "aggregate": "last",
+              "decimals": "",
+              "useThousands": true,
+              "compact": false,
+              "prefix": "",
+              "suffix": "",
+              "compareMode": "none",
+              "compareAlias": "",
+              "compareLabel": "",
+              "deltaType": "percent",
+              "invertTrend": false,
+              "useSparkline": false
+            }
+          ]
+        },
+        {
+          "type": "col",
+          "id": "col_metricClosed",
+          "size": "col-3",
+          "mobileSize": "col-6",
+          "children": [
+            {
+              "type": "metric",
+              "id": "metricClosed",
+              "dataProvider": "companySummary",
+              "width": "100%",
+              "height": "",
+              "title": "종료",
+              "icon": "fas fa-archive",
+              "accent": "gray",
+              "subText": "종료일이 지난 회사",
+              "valueAlias": "closed",
+              "aggregate": "last",
+              "decimals": "",
+              "useThousands": true,
+              "compact": false,
+              "prefix": "",
+              "suffix": "",
+              "compareMode": "none",
+              "compareAlias": "",
+              "compareLabel": "",
+              "deltaType": "percent",
+              "invertTrend": false,
+              "useSparkline": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "row",
+      "id": "rowMain",
       "children": [
         {
           "type": "card",
-          "id": "card1",
-          "size": "col-12",
-          "title": "회사 검색",
+          "id": "cardList",
+          "size": "col-8",
+          "mobileSize": "col-12",
+          "title": "회사 목록",
+          "icon": "fas fa-list",
+          "description": "행을 선택하면 상세 정보를 볼 수 있습니다.",
           "useCardHeader": true,
+          "useHeaderDivider": false,
           "children": [
+            {
+              "type": "button",
+              "id": "btnReset",
+              "label": "초기화",
+              "icon": "fas fa-undo",
+              "variant": "secondary",
+              "action": "resetSearch"
+            },
             {
               "type": "button",
               "id": "btnSearch",
               "label": "조회",
               "icon": "fas fa-search",
+              "variant": "default",
               "action": "search"
             },
             {
+              "type": "button",
+              "id": "btnNew",
+              "label": "신규 등록",
+              "icon": "fas fa-plus",
+              "variant": "default",
+              "action": "newCompany"
+            },
+            {
               "type": "card-body",
-              "id": "cardBody1",
+              "id": "bodyList",
               "children": [
                 {
-                  "type": "input",
-                  "id": "keyword",
-                  "size": "col-auto",
-                  "width": "350px",
-                  "label": "회사코드/명",
-                  "labelWidth": "100px",
-                  "horizontal": true,
-                  "editable": true,
-                  "hidden": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "card",
-          "id": "card2",
-          "size": "col-12",
-          "title": "회사 목록",
-          "useCardHeader": true,
-          "children": [
-            {
-              "type": "button",
-              "id": "btnAddRow",
-              "label": "행 추가",
-              "icon": "fas fa-plus",
-              "action": "addRow"
-            },
-            {
-              "type": "button",
-              "id": "btnSave",
-              "label": "저장",
-              "icon": "fas fa-save",
-              "action": "save"
-            },
-            {
-              "type": "card-body",
-              "id": "cardBody2",
-              "children": [
+                  "type": "row",
+                  "id": "rowSearch",
+                  "children": [
+                    {
+                      "type": "input",
+                      "id": "keyword",
+                      "size": "col-12",
+                      "mobileSize": "col-12",
+                      "width": "",
+                      "label": "회사코드/명",
+                      "labelWidth": "",
+                      "horizontal": false,
+                      "editable": true,
+                      "hidden": false
+                    }
+                  ]
+                },
+                {
+                  "type": "custom-html",
+                  "id": "companyFilter",
+                  "className": "frm-filter",
+                  "htmlContent": "<button type=\"button\" class=\"frm-chip\" data-filter=\"all\" aria-pressed=\"true\">전체</button>\n<button type=\"button\" class=\"frm-chip\" data-filter=\"active\" aria-pressed=\"false\">운영 중</button>\n<button type=\"button\" class=\"frm-chip\" data-filter=\"ending\" aria-pressed=\"false\">종료 임박</button>\n<button type=\"button\" class=\"frm-chip\" data-filter=\"ready\" aria-pressed=\"false\">시작 전</button>\n<button type=\"button\" class=\"frm-chip\" data-filter=\"closed\" aria-pressed=\"false\">종료</button>"
+                },
                 {
                   "type": "sheet",
                   "id": "companySheet",
-                  "dataProvider": "companyList",
+                  "dataProvider": "companyView",
                   "width": "100%",
-                  "height": "500px",
-                  "useSeq": true,
-                  "useStatus": true,
-                  "useDelete": true,
+                  "height": "480px",
+                  "useSeq": false,
+                  "useStatus": false,
+                  "useDelete": false,
                   "useDnd": false,
-                  "useExpendLastColumn": true,
+                  "useExpendLastColumn": false,
                   "offCellFocus": false,
-                  "offDisableColumnColor": false,
+                  "offDisableColumnColor": true,
                   "columns": [
                     {
                       "field": "company_id",
@@ -95,44 +234,159 @@
                       "required": false
                     },
                     {
+                      "field": "status_nm",
+                      "label": "상태",
+                      "type": "text",
+                      "width": 110,
+                      "align": "center",
+                      "hide": false,
+                      "editable": false,
+                      "required": false
+                    },
+                    {
                       "field": "company_cd",
                       "label": "회사코드",
                       "type": "text",
-                      "width": 150,
-                      "align": "center",
+                      "width": 130,
+                      "align": "left",
                       "hide": false,
-                      "editable": true,
-                      "required": true
+                      "editable": false,
+                      "required": false
                     },
                     {
                       "field": "company_nm",
                       "label": "회사명",
                       "type": "text",
-                      "width": 250,
+                      "width": 220,
                       "align": "left",
                       "hide": false,
-                      "editable": true,
-                      "required": true
+                      "editable": false,
+                      "required": false
                     },
                     {
                       "field": "sta_ymd",
                       "label": "시작일",
                       "type": "date",
-                      "width": 130,
+                      "width": 120,
                       "align": "center",
                       "hide": false,
-                      "editable": true,
-                      "required": true
+                      "editable": false,
+                      "required": false
                     },
                     {
                       "field": "end_ymd",
                       "label": "종료일",
                       "type": "date",
-                      "width": 130,
+                      "width": 120,
                       "align": "center",
                       "hide": false,
-                      "editable": true,
+                      "editable": false,
                       "required": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "id": "cardDetail",
+          "size": "col-4",
+          "mobileSize": "col-12",
+          "title": "회사 정보",
+          "icon": "fas fa-building",
+          "description": "",
+          "useCardHeader": true,
+          "useHeaderDivider": false,
+          "children": [
+            {
+              "type": "button",
+              "id": "btnDelete",
+              "label": "삭제",
+              "icon": "fas fa-trash",
+              "variant": "danger",
+              "action": "deleteCompany"
+            },
+            {
+              "type": "button",
+              "id": "btnSave",
+              "label": "저장",
+              "icon": "fas fa-save",
+              "variant": "primary",
+              "action": "saveCompany"
+            },
+            {
+              "type": "card-body",
+              "id": "bodyDetail",
+              "children": [
+                {
+                  "type": "custom-html",
+                  "id": "companyDetailHead",
+                  "className": "",
+                  "htmlContent": "<div class=\"frm-detail-head\"><span class=\"frm-detail-name\"></span><span class=\"frm-badge\"></span></div>\n<div class=\"frm-detail-error\" role=\"alert\"></div>"
+                },
+                {
+                  "type": "row",
+                  "id": "rowDetail",
+                  "children": [
+                    {
+                      "type": "input",
+                      "id": "detailCompanyCd",
+                      "size": "col-12",
+                      "mobileSize": "col-12",
+                      "width": "",
+                      "label": "회사코드 *",
+                      "labelWidth": "",
+                      "horizontal": false,
+                      "editable": true,
+                      "hidden": false
+                    },
+                    {
+                      "type": "input",
+                      "id": "detailCompanyNm",
+                      "size": "col-12",
+                      "mobileSize": "col-12",
+                      "width": "",
+                      "label": "회사명 *",
+                      "labelWidth": "",
+                      "horizontal": false,
+                      "editable": true,
+                      "hidden": false
+                    },
+                    {
+                      "type": "date-input",
+                      "id": "detailStaYmd",
+                      "size": "col-6",
+                      "mobileSize": "col-12",
+                      "width": "",
+                      "label": "시작일 *",
+                      "labelWidth": "",
+                      "horizontal": false,
+                      "editable": true,
+                      "hidden": false,
+                      "format": "YYYY-MM-DD",
+                      "placeholder": "YYYY-MM-DD",
+                      "useToday": false,
+                      "useIcon": true,
+                      "directInput": true
+                    },
+                    {
+                      "type": "date-input",
+                      "id": "detailEndYmd",
+                      "size": "col-6",
+                      "mobileSize": "col-12",
+                      "width": "",
+                      "label": "종료일",
+                      "labelWidth": "",
+                      "horizontal": false,
+                      "editable": true,
+                      "hidden": false,
+                      "format": "YYYY-MM-DD",
+                      "placeholder": "비우면 계속 운영",
+                      "useToday": false,
+                      "useIcon": true,
+                      "directInput": true
                     }
                   ]
                 }
@@ -141,6 +395,12 @@
           ]
         }
       ]
+    },
+    {
+      "type": "custom-html",
+      "id": "pageSetup",
+      "className": "",
+      "htmlContent": "<style>\n#rowSummary .vb-metric { margin-bottom: 16px; }\n.frm-filter { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }\n.frm-chip { height: 30px; padding: 0 12px; border: 1px solid #d5d9de; border-radius: 999px; background: #fff; color: #57606a; font-size: 13px; }\n.frm-chip:hover { background: #f6f7f9; }\n.frm-chip:focus-visible { outline: 2px solid #7fa6d6; outline-offset: 2px; }\n.frm-chip[aria-pressed=\"true\"] { background: #242323; border-color: #242323; color: #fff; }\n.frm-badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; line-height: 18px; }\n.frm-badge-active { background: #e6f4ec; color: #2f6f4e; }\n.frm-badge-ending { background: #fdf0e2; color: #94530f; }\n.frm-badge-ready { background: #e8f0fa; color: #3a6297; }\n.frm-badge-closed, .frm-badge-new { background: #efefef; color: #555; }\n.frm-detail-head { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; min-height: 26px; }\n.frm-detail-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 17px; font-weight: 700; color: #1f2328; }\n.frm-detail-error { margin-bottom: 12px; padding: 8px 12px; border-radius: 8px; background: #fbeaea; color: #a33a37; font-size: 13px; }\n.frm-detail-error:empty { display: none; }\n#companySheet { --ag-border-radius: 10px; --ag-row-height: 44px; }\n#companySheet .ag-row { cursor: pointer; }\n</style>\n<script>\nsetTimeout(function () {\n  if (window.VB && VB.actions && VB.actions.init && window.companySheet) { VB.doAction('init'); }\n}, 0);\n</script>"
     }
   ],
   "codes": []

@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "afterSave",
+  "displayName": "저장 완료 처리",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}

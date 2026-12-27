@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "init",
+  "displayName": "화면 초기화",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "afterDelete",
+  "displayName": "삭제 완료 처리",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}

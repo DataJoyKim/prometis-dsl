@@ -1,0 +1,32 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "deleteWorkflow",
+  "displayName": "삭제 워크플로우",
+  "type": "WORKFLOW",
+  "argsName": null,
+  "contents": {
+    "workflowCode": "FRM_COMPANY_SAVE",
+    "confirmMsg": "선택한 회사를 삭제하시겠습니까?",
+    "requestMessages": [
+      {
+        "messageId": "companyList",
+        "columnSet": ""
+      }
+    ],
+    "resultHandler": [
+      {
+        "orderNum": "1",
+        "handlerType": "ACTION",
+        "handlerContent": "{\"actionName\":\"afterDelete\"}"
+      }
+    ],
+    "failureHandler": [
+      {
+        "orderNum": "1",
+        "handlerType": "ALERT",
+        "handlerContent": ""
+      }
+    ]
+  }
+}

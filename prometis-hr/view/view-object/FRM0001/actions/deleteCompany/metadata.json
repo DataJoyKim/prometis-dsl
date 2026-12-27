@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "deleteCompany",
+  "displayName": "삭제 요청",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}

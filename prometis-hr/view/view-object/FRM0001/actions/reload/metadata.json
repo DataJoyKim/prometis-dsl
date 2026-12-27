@@ -1,8 +1,8 @@
 {
   "kind": "ViewAction",
   "version": 1,
-  "actionName": "addRow",
-  "displayName": "행 추가",
+  "actionName": "reload",
+  "displayName": "다시 조회",
   "type": "SCRIPT",
   "argsName": null,
   "contents": null

@@ -17,8 +17,8 @@
     "resultHandler": [
       {
         "orderNum": "1",
-        "handlerType": "DATA_BINDING",
-        "handlerContent": "{\"messageId\": \"companyList\", \"dataProvider\": \"companyList\"}"
+        "handlerType": "ACTION",
+        "handlerContent": "{\"actionName\":\"bindCompanies\"}"
       }
     ],
     "failureHandler": [

@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "newCompany",
+  "displayName": "신규 등록",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}

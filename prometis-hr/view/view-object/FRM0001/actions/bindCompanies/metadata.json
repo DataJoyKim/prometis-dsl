@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "bindCompanies",
+  "displayName": "조회 결과 표시",
+  "type": "SCRIPT",
+  "argsName": "contents",
+  "contents": null
+}

@@ -1,2 +1,2 @@
-global._message.searchParam = [ { keyword: $('#keyword').val() } ];
-VB.doAction('searchWorkflow');
+if (!global._company.confirmLeave()) return;
+VB.doAction('reload');

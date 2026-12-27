@@ -17,13 +17,8 @@
     "resultHandler": [
       {
         "orderNum": "1",
-        "handlerType": "ALERT",
-        "handlerContent": ""
-      },
-      {
-        "orderNum": "2",
         "handlerType": "ACTION",
-        "handlerContent": "{\"actionName\": \"search\"}"
+        "handlerContent": "{\"actionName\":\"afterSave\"}"
       }
     ],
     "failureHandler": [

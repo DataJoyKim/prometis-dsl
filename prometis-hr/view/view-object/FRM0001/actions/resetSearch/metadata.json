@@ -1,0 +1,9 @@
+{
+  "kind": "ViewAction",
+  "version": 1,
+  "actionName": "resetSearch",
+  "displayName": "검색 초기화",
+  "type": "SCRIPT",
+  "argsName": null,
+  "contents": null
+}
