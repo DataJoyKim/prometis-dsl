@@ -1,0 +1,13 @@
+{
+  "kind": "Menu",
+  "version": 1,
+  "menuCd": "SYSTEM_ADMIN",
+  "menuNm": "시스템관리",
+  "parentMenuCd": null,
+  "orderNum": 0,
+  "icon": null,
+  "objectCode": null,
+  "permissions": [
+    "SYSTEM_ADMIN_AUTH"
+  ]
+}
